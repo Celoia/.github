@@ -1,5 +1,9 @@
 # Celoia
 
+<p>
+  <img src="./assets/celoia-mark-gradient-1024.png" alt="Celoia" width="96" />
+</p>
+
 Celoia turns revenue signal into approved system action.
 
 Revenue teams already have the signal: meetings, emails, CRM records, calendars, files, and Slack threads. Celoia detects what needs to happen, drafts the follow-through, routes it for approval, and keeps every action grounded in evidence.
